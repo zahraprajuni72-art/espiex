@@ -37,7 +37,7 @@
       console.log(`📦 ${i + 1}/${resis.length}: ${resi}`);
 
       const input = document.querySelector(
-        '.ssc-input input[placeholder="Input"]'
+        '.ssc-input input[placeholder="Input or Input"]'
       );
 
       if (!input) {
