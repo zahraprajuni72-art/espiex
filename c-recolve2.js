@@ -36,9 +36,12 @@
 
       console.log(`📦 ${i + 1}/${resis.length}: ${resi}`);
 
-      const input = document.querySelector(
-        '.ssc-input input[placeholder="Scan or Input"]'
-      );
+      const input = [...document.querySelectorAll("input")]
+        .find(el =>
+          el.getAttribute("placeholder") === "Scan or Input" &&
+          el.offsetWidth > 0 &&
+          el.offsetHeight > 0
+        );
 
       if (!input) {
         console.error("❌ Input tidak ditemukan. Proses dihentikan.");
